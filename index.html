@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MANGA ARCHIVES — The Definitive Manga Database</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Serif+JP:wght@300;400;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <!-- ═══════════════════════════════ HEADER ═══════════════ -->
+  <header id="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-jp">漫画庫</span>
+        <span class="logo-en">MANGA ARCHIVES</span>
+      </div>
+      <nav id="mainNav">
+        <a href="#home"    class="nav-link" data-section="home">HOME</a>
+        <a href="#catalog" class="nav-link" data-section="catalog">CATALOG</a>
+        <a href="#history" class="nav-link" data-section="history">HISTORY</a>
+        <a href="#reviews" class="nav-link" data-section="reviews">REVIEWS</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home"    class="nav-link">HOME</a>
+      <a href="#catalog" class="nav-link">CATALOG</a>
+      <a href="#history" class="nav-link">HISTORY</a>
+      <a href="#reviews" class="nav-link">REVIEWS</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-panels">
+      <div class="hp hp1"></div><div class="hp hp2"></div>
+      <div class="hp hp3"></div><div class="hp hp4"></div>
+      <div class="hp hp5"></div>
+    </div>
+    <div class="speed-lines"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">The Definitive Manga Database — est. 2025</p>
+      <h1 class="hero-title">
+        <span class="ht1">THE</span>
+        <span class="ht2">MANGA</span>
+        <span class="ht3">ARCHIVE</span>
+      </h1>
+      <p class="hero-sub">Real reviews. Deep history. Honest ratings from readers who actually finish what they start.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn-primary">BROWSE CATALOG</a>
+        <a href="#reviews" class="btn-ghost">WRITE A REVIEW</a>
+      </div>
+    </div>
+    <div class="ticker-bar">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CATALOG ═════════════════ -->
+  <section class="catalog-section" id="catalog">
+    <div class="section-head">
+      <h2 class="section-title">CATALOG</h2>
+      <div class="sh-line"></div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-cat="all">ALL</button>
+      <button class="filter-btn" data-cat="shonen">SHONEN</button>
+      <button class="filter-btn" data-cat="seinen">SEINEN</button>
+      <button class="filter-btn" data-cat="isekai">ISEKAI</button>
+      <button class="filter-btn" data-cat="dark">DARK</button>
+      <button class="filter-btn" data-cat="classic">CLASSIC</button>
+    </div>
+
+    <div class="manga-grid" id="mangaGrid">
+      <!-- cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ HISTORY ════════════════ -->
+  <section class="history-section" id="history">
+    <div class="history-bg-text">歴史</div>
+    <div class="section-head light">
+      <h2 class="section-title">THE HISTORY OF MANGA</h2>
+      <div class="sh-line red"></div>
+    </div>
+    <p class="history-intro">Manga spans over a thousand years of sequential art, from ancient scrolls to global phenomenon. Here's how it got here.</p>
+
+    <div class="timeline" id="timeline">
+
+      <div class="tl-entry" data-year="1200s">
+        <div class="tl-year">1200s</div>
+        <div class="tl-body">
+          <h3>The Chōjū-giga Scrolls</h3>
+          <p>Attributed to the monk Toba Sōjō, the <em>Chōjū-jinbutsu-giga</em> (Scrolls of Frolicking Animals) are often cited as the earliest ancestor of manga. Painted on paper, these scrolls depict animals — frogs, rabbits, monkeys — playing, wrestling, and even praying in satirical imitation of humans. No text. Pure sequential image storytelling.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1700s">
+        <div class="tl-year">1700s</div>
+        <div class="tl-body">
+          <h3>Kibyōshi & Woodblock Print Comics</h3>
+          <p>The Edo period gave rise to <em>kibyōshi</em> ("yellow-cover books") — illustrated comic booklets for adult readers satirizing politics and society. Artists like Santō Kyōden blended image and text in ways that feel surprisingly modern. This era established Japan's taste for pictorial narrative as a serious art form.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1814">
+        <div class="tl-year">1814</div>
+        <div class="tl-body">
+          <h3>Hokusai coins "Manga"</h3>
+          <p>Katsushika Hokusai — the legendary ukiyo-e artist behind <em>The Great Wave</em> — published the first volume of his <em>Hokusai Manga</em>, a collection of sketches covering everything from nature to ghosts to everyday people. He used the word "manga" (漫画), meaning "whimsical pictures," to describe them. The term stuck.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1900s">
+        <div class="tl-year">Early 1900s</div>
+        <div class="tl-body">
+          <h3>Western Influence & Political Cartoons</h3>
+          <p>As Japan opened to the West during the Meiji Restoration, foreign comic strips flooded in. Artists adapted these styles, blending American panel structures with Japanese aesthetic sensibility. Political satire magazines like <em>Tokyo Puck</em> (1905) became cultural battlegrounds, proving manga could challenge power.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1947">
+        <div class="tl-year">1947</div>
+        <div class="tl-body">
+          <h3>Osamu Tezuka — The God of Manga</h3>
+          <p>Post-war Japan was hungry for escape. Osamu Tezuka delivered <em>Shin Takarajima</em> (New Treasure Island) and changed everything. Borrowing cinematic techniques — close-ups, dynamic angles, motion lines — Tezuka invented the visual language modern manga still speaks. His later works like <em>Astro Boy</em>, <em>Black Jack</em>, and <em>Phoenix</em> established manga as a legitimate literary form.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1959">
+        <div class="tl-year">1959</div>
+        <div class="tl-body">
+          <h3>Shōnen Jump & the Weekly Magazine Era</h3>
+          <p>The launch of <em>Weekly Shōnen Magazine</em> (1959) and later <em>Weekly Shōnen Jump</em> (1968) industrialized manga. Serialized storytelling became the dominant form — authors cranking out chapters week after week, racing against reader polls that determined their survival. Jump's "friendship, effort, victory" formula produced <em>Dragon Ball</em>, <em>One Piece</em>, <em>Naruto</em>, and dozens of others that defined childhoods globally.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1970s">
+        <div class="tl-year">1970s–80s</div>
+        <div class="tl-body">
+          <h3>Seinen, Shōjo & the Diversification</h3>
+          <p>Manga exploded into every demographic. <em>Shōjo</em> manga, aimed at girls, developed its own visual language: soft lines, emotional interiority, romance. <em>Seinen</em> (adult men) and <em>josei</em> (adult women) magazines explored darker, more complex territory. Manga was no longer a single thing — it was an entire publishing ecosystem.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="1989">
+        <div class="tl-year">1989</div>
+        <div class="tl-body">
+          <h3>Berserk Begins</h3>
+          <p>Kentaro Miura began serializing <em>Berserk</em> in <em>Young Animal</em>. Its uncompromising darkness, breathtaking art, and deeply human characters set a new ceiling for what manga could achieve artistically. It would run — with legendary hiatuses — until Miura's death in 2021, influencing virtually every dark fantasy work that followed.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="2000s">
+        <div class="tl-year">2000s</div>
+        <div class="tl-body">
+          <h3>Global Expansion & the Manga Boom</h3>
+          <p>Anime adaptations of <em>Dragon Ball Z</em>, <em>Naruto</em>, and <em>One Piece</em> carried manga into living rooms worldwide. American bookstores created manga sections. Scanlation communities on the early internet made untranslated series accessible globally — illegally, but undeniably. Manga went from niche import to cultural force.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="2010s">
+        <div class="tl-year">2010s</div>
+        <div class="tl-body">
+          <h3>Digital Revolution & the Isekai Explosion</h3>
+          <p>Digital distribution through platforms like <em>Crunchyroll</em>, <em>VIZ Media</em>, and <em>Manga Plus</em> made legal simultaneous worldwide release possible. Meanwhile, the <em>isekai</em> genre — characters transported to fantasy worlds — exploded from web novel origins into a dominant manga force. Critics debated oversaturation; readers didn't care.</p>
+        </div>
+      </div>
+
+      <div class="tl-entry" data-year="2020s">
+        <div class="tl-year">2020s — Now</div>
+        <div class="tl-body">
+          <h3>Mainstream Dominance</h3>
+          <p>Manga outsells American comics by an enormous margin. <em>Jujutsu Kaisen</em>, <em>Chainsaw Man</em>, and <em>Dungeon Meshi</em> command global audiences. The medium's influence on film, fashion, and art is undeniable. Yet the fundamental contract remains unchanged: one author, one story, published chapter by chapter, earning the next week through the quality of the work.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ REVIEWS ════════════════ -->
+  <section class="reviews-section" id="reviews">
+    <div class="section-head">
+      <h2 class="section-title">READER REVIEWS</h2>
+      <div class="sh-line"></div>
+    </div>
+
+    <!-- WRITE A REVIEW FORM -->
+    <div class="review-form-wrap">
+      <h3 class="form-title">WRITE A REVIEW</h3>
+      <div class="review-form" id="reviewForm">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>YOUR NAME</label>
+            <input type="text" id="reviewerName" placeholder="e.g. GriffithSimp99"/>
+          </div>
+          <div class="form-group">
+            <label>SELECT MANGA</label>
+            <select id="reviewManga">
+              <option value="">— choose a title —</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>YOUR RATING</label>
+          <div class="star-selector" id="starSelector">
+            <button class="star-btn" data-val="1">★</button>
+            <button class="star-btn" data-val="2">★</button>
+            <button class="star-btn" data-val="3">★</button>
+            <button class="star-btn" data-val="4">★</button>
+            <button class="star-btn" data-val="5">★</button>
+          </div>
+          <span class="star-label" id="starLabel">Click to rate</span>
+        </div>
+
+        <div class="form-group">
+          <label>YOUR REVIEW</label>
+          <textarea id="reviewText" placeholder="What did you think? No spoilers (or do it, we're not your parents)." rows="5"></textarea>
+        </div>
+
+        <button class="submit-btn" id="submitReview">POST REVIEW →</button>
+        <p class="form-msg" id="formMsg"></p>
+      </div>
+    </div>
+
+    <!-- REVIEWS DISPLAY -->
+    <div class="reviews-list" id="reviewsList">
+      <!-- injected by JS -->
+    </div>
+    <p class="no-reviews-msg" id="noReviewsMsg" style="display:none;">No reviews yet. Be the first.</p>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">MANGA ARCHIVES</div>
+      <p class="footer-jp">すべての漫画はここに。</p>
+      <p class="footer-copy">© 2026 Manga Archives — Your complete manga reference.</p>
+    </div>
+  </footer>
+
+  <!-- MANGA DETAIL MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
